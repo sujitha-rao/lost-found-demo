@@ -4,6 +4,8 @@ This is the configuration used for the Finn chat agent. Create it under **Agents
 
 Replace `<EXEC_URL>` with your Apps Script web app URL and `<SECRET>` with the value set in `Code.gs`.
 
+![Finn conversation flow](images/retell-flow.png)
+
 ---
 
 ## 1. Global settings

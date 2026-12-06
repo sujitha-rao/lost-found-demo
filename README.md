@@ -54,6 +54,14 @@ A prototype chat assistant for an airport lost & found desk, built with **Retell
 
 ## Architecture
 
+### Retell conversation flow
+
+![Finn conversation flow in Retell AI](docs/images/retell-flow.png)
+
+*Welcome → Intake → Extract → Search → Has Match → Confirm Match → Ask Verification → Verify → Verify Result → Book Pickup → Log Case → Close → End Call, with Retry, Locked, No Match, Pickup Declined and a global Urgent node.*
+
+### System overview
+
 ```
  Traveler ──► Retell chat widget (GitHub Pages)
                     │
